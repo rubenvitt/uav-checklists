@@ -59,8 +59,8 @@ importers:
         specifier: ^8.5.2
         version: 8.5.2(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       signature_pad:
-        specifier: ^5.1.8
-        version: 5.1.8
+        specifier: ^5.1.9
+        version: 5.1.9
       vaul:
         specifier: ^1.1.2
         version: 1.1.2(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -3329,8 +3329,8 @@ packages:
     resolution: {integrity: sha512-bzyZ1e88w9O1iNJbKnOlvYTrWPDl46O1bG0D3XInv+9tkPrxrN8jUUTiFlDkkmKWgn1M6CfIA13SuGqOa9Korw==}
     engines: {node: '>=14'}
 
-  signature_pad@5.1.8:
-    resolution: {integrity: sha512-OlLrtsQhr/c4KesnhlcHHkTkllBDg+TqBoOeq8eoig9F29gkOkVoCIize3OKYCZ7jyxBH1SJEvUI+A0nMnedkw==}
+  signature_pad@5.1.9:
+    resolution: {integrity: sha512-APnSztiw0vu8QHIErCv6+8GcqZHImLaq4nnQSvPaUaN8KjevB78OqnQMI0qTpO61JwsDJiungHsSNEY5P+fI+w==}
 
   smob@1.6.2:
     resolution: {integrity: sha512-RQsvleCbF8cVHEv+xuDGaA4pOizFqJ0GgjtMSRo6oP8pnN7WsigHgVGey6aILRBKv4W2YOMHLqbKdnB6hpB9fw==}
@@ -7155,7 +7155,7 @@ snapshots:
 
   signal-exit@4.1.0: {}
 
-  signature_pad@5.1.8: {}
+  signature_pad@5.1.9: {}
 
   smob@1.6.2: {}
 
