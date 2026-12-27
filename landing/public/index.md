@@ -234,7 +234,7 @@ Ein laufender Einsatz 56 Stunden, ein abgeschlossener 24, ein gelöschter noch 3
 
 ### Was kostet das, und unter welchen Bedingungen dürfen wir es nutzen?
 
-Es kostet nichts, es gibt keine Lizenzschlüssel und keine Nutzerzahlbegrenzung. Der Quellcode liegt offen auf GitHub; eine Bereitschaft kann ihn nehmen, hosten und für sich anpassen. Er steht unter der AGPL-3.0: Wer eine geänderte Fassung weitergibt oder für andere betreibt, legt deren Quellcode unter derselben Lizenz offen.
+Es kostet nichts, es gibt keine Lizenzschlüssel und keine Nutzerzahlbegrenzung. Der Quellcode liegt offen auf GitHub; eine Bereitschaft kann ihn nehmen, hosten und für sich anpassen. Er steht unter CC BY-NC-SA 4.0: Nutzen und Anpassen ist erlaubt, kommerzieller Vertrieb nicht, und geänderte Fassungen bleiben unter derselben Lizenz.
 
 ### Wir hätten gern eine Änderung. Geht das?
 

@@ -79,8 +79,8 @@ const faq: Array<{ q: string; a: ReactNode }> = [
       <>
         Es kostet nichts, es gibt keine Lizenzschlüssel und keine Nutzerzahlbegrenzung. Der
         Quellcode liegt offen auf GitHub; eine Bereitschaft kann ihn nehmen, hosten und für sich
-        anpassen. Er steht unter der AGPL-3.0: Wer eine geänderte Fassung weitergibt oder für andere
-        betreibt, legt deren Quellcode unter derselben Lizenz offen.
+        anpassen. Er steht unter CC BY-NC-SA 4.0: Nutzen und Anpassen ist erlaubt, kommerzieller
+        Vertrieb nicht, und geänderte Fassungen bleiben unter derselben Lizenz.
       </>
     ),
   },
