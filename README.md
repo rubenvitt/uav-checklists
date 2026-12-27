@@ -193,4 +193,17 @@ Sämtliche Daten werden ausschließlich im Browser gespeichert:
 
 ## Lizenz
 
-Siehe [LICENSE](LICENSE) für Details.
+Copyright (C) 2026 Ruben Vitt
+
+Dieses Programm ist freie Software. Du darfst es unter den Bedingungen der
+[GNU Affero General Public License, Version 3](LICENSE) (SPDX: `AGPL-3.0-only`) nutzen,
+weitergeben und ändern, auch kommerziell. Wer eine geänderte Fassung weitergibt oder als
+Netzdienst für andere betreibt, muss deren vollständigen Quellcode unter derselben Lizenz
+zugänglich machen. Es gibt keine Gewährleistung.
+
+Nicht unter dieser Lizenz stehen:
+
+- Schriften: jeweils eigene Lizenz ihrer Schriftfamilie (SIL Open Font License 1.1).
+- Bilder, Fotos und Grafiken Dritter: Sie behalten die Lizenz ihrer Quelle.
+- Name und Zeichen des Deutschen Roten Kreuzes und das Rotkreuzzeichen: Sie sind rechtlich
+  geschützt, diese Lizenz gibt kein Recht, sie zu verwenden.

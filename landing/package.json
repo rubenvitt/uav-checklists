@@ -2,6 +2,7 @@
   "name": "uav-checklists-landing",
   "private": true,
   "version": "1.0.0",
+  "license": "AGPL-3.0-only",
   "type": "module",
   "description": "Eigenständige Landingpage für Flugmappe — getrennt vom PWA-Build, separat hostbar.",
   "scripts": {

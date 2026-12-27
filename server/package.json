@@ -19,7 +19,7 @@
     "hono"
   ],
   "author": "",
-  "license": "ISC",
+  "license": "AGPL-3.0-only",
   "dependencies": {
     "@hono/node-server": "^2.1.11",
     "better-sqlite3": "^13.2.0",
