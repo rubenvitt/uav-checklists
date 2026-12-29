@@ -20,3 +20,26 @@ jobs:
           token: ${{ secrets.GITHUB_TOKEN }}
           delay: 30
           interval: 15
+          # The "CodeQL" summary is "neutral" until the analyses are uploaded, and
+          # stays neutral on Dependabot PRs (never analyzed there). This action
+          # counts neutral as failed, so the next step reads the summary instead.
+          # The "Analyze (…)" jobs are still awaited here.
+          ignore: CodeQL
+
+      # Fails only on a real CodeQL result (new alerts), never on "neutral".
+      - name: Check CodeQL summary
+        if: github.event.pull_request.user.login != 'dependabot[bot]'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          CHECKS_URL: repos/${{ github.repository }}/commits/${{ github.event.pull_request.head.sha }}/check-runs?check_name=CodeQL
+        run: |
+          for attempt in 1 2 3 4 5 6 7 8; do
+            result=$(gh api "$CHECKS_URL" --jq '.check_runs[0].conclusion // "pending"') || result=unreadable
+            echo "CodeQL: $result (attempt $attempt)"
+            case "$result" in
+              success|skipped) exit 0 ;;
+              neutral|pending|unreadable) sleep 15 ;;
+              *) echo "::error::CodeQL finished with \"$result\""; exit 1 ;;
+            esac
+          done
+          echo "::warning::CodeQL reported no final result, last state: $result"
