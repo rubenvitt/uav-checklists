@@ -15,7 +15,7 @@ const pillars = [
   {
     icon: TbEyeOff,
     title: 'Kein Tracking',
-    body: 'Keine Analytics, keine Werbe-Skripte, keine eingebetteten Drittanbieter-Schriften. Auch diese Seite hier lädt nichts von fremden Servern nach.',
+    body: 'Keine Werbe-Skripte, keine eingebetteten Drittanbieter-Schriften, keine Wiedererkennung. Diese Seite hier zählt nur ihre Aufrufe, ohne Cookies und auf einem eigenen Server.',
   },
   {
     icon: TbTrash,
