@@ -108,8 +108,8 @@ export default function Footer({ base = '' }: { base?: string }) {
               Flugverkehr adsb.lol (ODbL) und adsb.fi.
             </p>
             <p className="mt-5 font-mono text-[0.7rem] text-paper-3/35">
-              Stand {site.revision} · Diese Seite lädt keine Skripte oder Schriften von fremden
-              Servern und setzt keine Cookies.
+              Stand {site.revision} · Diese Seite zählt Aufrufe auf einem eigenen Server
+              (Liwan), ohne Cookies und ohne IP-Adressen zu speichern.
             </p>
           </div>
         </div>

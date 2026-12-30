@@ -104,11 +104,12 @@ als statische Dateien erreichbar.
 
 ## Datenschutz
 
-Die Seite lädt nichts von fremden Servern nach und setzt keine Cookies:
+Die Seite lädt nichts von Drittanbietern nach und setzt keine Cookies:
 
 - Schriften (Archivo, IBM Plex Sans, IBM Plex Mono) werden über
   `@fontsource`-Pakete selbst ausgeliefert — kein Google-Fonts-Abruf.
-- Keine Analytics, keine eingebetteten Videos, keine externen Skripte.
+- Seitenaufrufe zählt die selbst betriebene Software Liwan (`puls.rubeen.dev`), ohne
+  IP-Speicherung und Wiedererkennung. Sonst keine externen Skripte, keine eingebetteten Videos.
 - Keine Formulare, keine Speicherung im Browser.
 
 Das sollte so bleiben — es ist Teil der Aussage der Seite.
