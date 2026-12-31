@@ -109,7 +109,7 @@ Die Seite lädt nichts von Drittanbietern nach und setzt keine Cookies:
 - Schriften (Archivo, IBM Plex Sans, IBM Plex Mono) werden über
   `@fontsource`-Pakete selbst ausgeliefert — kein Google-Fonts-Abruf.
 - Seitenaufrufe zählt die selbst betriebene Software Liwan (`puls.rubeen.dev`), ohne
-  IP-Speicherung und Wiedererkennung. Sonst keine externen Skripte, keine eingebetteten Videos.
+  IP-Speicherung, aber mit Verweildauer, Land und täglich wechselnder Besucher-Kennung. Sonst keine externen Skripte, keine eingebetteten Videos.
 - Keine Formulare, keine Speicherung im Browser.
 
 Das sollte so bleiben — es ist Teil der Aussage der Seite.

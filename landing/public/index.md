@@ -110,7 +110,7 @@ Einsatzdaten verlassen das Gerät nicht. Alles, was erfasst wird — Stichwort, 
 
 - **Kein Backend:** Die Anwendung ist eine statische Web-App. Es gibt keinen Server, der Einsatzdaten entgegennimmt, und damit auch keinen, der sie verlieren könnte.
 - **Kein Konto:** Keine Registrierung, kein Login, keine Benutzerverwaltung. Wer den Link öffnet, kann sofort einen Einsatz anlegen.
-- **Kein Tracking:** Keine Werbe-Skripte, keine eingebetteten Drittanbieter-Schriften, keine Wiedererkennung. Diese Seite hier zählt nur ihre Aufrufe, ohne Cookies und auf einem eigenen Server.
+- **Kein Werbetracking:** Keine Werbe-Skripte, keine eingebetteten Drittanbieter-Schriften. Diese Seite hier zählt ihre Besuche ohne Cookies auf einem eigenen Server.
 - **Selbstlöschend:** Ein laufender Einsatz verfällt nach 56 Stunden, ein abgeschlossener nach 24. Wer den Bericht behalten will, exportiert vorher das PDF.
 
 ### Was doch nach draußen geht
